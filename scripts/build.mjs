@@ -73,7 +73,7 @@ const layout = ({ title, desc, path, og, body, jsonld }) => `<!doctype html>
 <body>
 <header class="top"><a class="logo" href="/"><span class="logo-mark">🎫</span><b>${BRAND}</b><small>${TAGLINE}</small></a><button class="theme" id="theme" aria-label="다크모드 전환">🌓</button></header>
 <main>${body}</main>
-<footer><p><b>${BRAND}</b> · 매월 1일 할인코드 업데이트 · 최종 확인 ${monthKR}</p><p>이 사이트의 일부 링크는 제휴 링크이며, 구매·예약 시 운영자에게 수수료가 지급될 수 있습니다. 쿠폰 조건은 각 스토어 정책에 따라 예고 없이 변경될 수 있습니다.</p><p><a href="/">홈</a> · <a href="https://pinda.kr">핀다AI</a></p></footer>
+<footer><p><b>${BRAND}</b> · 매월 1일 할인코드 업데이트 · 최종 확인 ${monthKR}</p><p>이 사이트의 일부 링크는 제휴 링크이며, 구매·예약 시 운영자에게 수수료가 지급될 수 있습니다. 쿠폰 조건은 각 스토어 정책에 따라 예고 없이 변경될 수 있습니다.</p><p><a href="/">홈</a> · <a href="https://saju.pinda.kr">핀다AI</a></p></footer>
 <div class="toast" id="toast" role="status"></div>
 <script>${js}</script></body></html>`;
 
