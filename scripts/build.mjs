@@ -93,7 +93,7 @@ await cp("public", "dist", { recursive: true });
 
 // 홈
 const hot = stores.flatMap((s) => s.items.filter((i) => i.code && !i.expired).slice(0, 1).map((i) => ({ s, i }))).slice(0, 8);
-const homeBody = `<section class="hero"><h1>${monthKR} 할인쿠폰 · 프로모션코드<br><span>한 곳에서 복사하고 바로 쓰세요</span></h1>
+const homeBody = `<p style="text-align:center;margin:18px 0 0"><a href="https://coupon.jeakyung.com/" style="display:inline-block;padding:12px 22px;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:700;text-align:center">할인쿠폰노트 바로가기 - 카드·여행·가전 쿠폰 모음 →</a></p><section class="hero"><h1>${monthKR} 할인쿠폰 · 프로모션코드<br><span>한 곳에서 복사하고 바로 쓰세요</span></h1>
 <p>아고다·트립닷컴·클룩부터 쿠팡·알리까지, 지금 쓸 수 있는 코드만 모았어요. 코드를 누르면 복사되고 스토어가 열립니다.</p>
 <label class="search"><span>🔍</span><input id="q" type="search" placeholder="스토어나 쿠폰 검색 (예: 아고다, 신규)" autocomplete="off"></label></section>
 <nav class="cats" aria-label="카테고리">${Object.entries(CATS).map(([k, v]) => `<a href="#${k}">${v}</a>`).join("")}</nav>
